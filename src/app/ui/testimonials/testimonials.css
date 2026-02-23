@@ -1,0 +1,21 @@
+.testimonials .card {
+  border: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.testimonials .card-body,
+.testimonials .card-footer {
+  background-color: #ffffff;
+}
+
+.testimonials .card-body p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.testimonials .blockquote-footer {
+  background: transparent;
+  color: #1c2630;
+  border: 0;
+  padding-left: 0;
+}

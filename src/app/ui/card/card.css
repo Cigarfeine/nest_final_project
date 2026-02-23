@@ -1,0 +1,61 @@
+ .hero-carousel {
+  max-height: 480px;
+  overflow: hidden;
+}
+
+.hero-image {
+  object-fit: cover;
+  height: 480px;
+  border-radius: 1.5rem;
+}
+
+.hero-carousel .carousel-inner {
+  border-radius: 1.5rem;
+}
+
+.hero-carousel .carousel-caption {
+  background: transparent;
+  left: 5%;
+  right: auto;
+  bottom: 12%;
+  text-align: left;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .hero-image {
+    height: 260px;
+    border-radius: 1rem;
+  }
+
+  .hero-carousel .carousel-caption {
+    padding: 0.75rem 1rem;
+    bottom: 8%;
+  }
+
+  .hero-title {
+    font-size: 1.4rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .hero-thumbs .hero-thumb-image {
+    height: 60px;
+  }
+}

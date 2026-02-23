@@ -1,0 +1,12 @@
+.card {
+  border-radius: 8px;
+}
+
+.card-text {
+  line-height: 1.6;
+}
+
+.card-img-top {
+  max-height: 400px;
+  object-fit: cover;
+}

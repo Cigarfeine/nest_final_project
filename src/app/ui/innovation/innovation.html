@@ -1,0 +1,59 @@
+<div class="container py-5">
+  <div class="tech-section">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-md-10 col-12">
+        <div class="text-center mb-4">
+          <h2 class="section-title">Astronomy Picture of the Day</h2>
+          <p class="text-muted">Powered by NASA Open API</p>
+        </div>
+
+        <div *ngIf="isLoading" class="text-center my-5">
+          <div class="spinner-border" role="status" aria-label="Loading NASA data"></div>
+        </div>
+
+        <div *ngIf="hasError" class="alert alert-danger text-center">
+          Failed to load NASA data.
+        </div>
+
+        <div *ngIf="!isLoading && !hasError && apodData">
+          <div class="card shadow-sm">
+          <ng-container *ngIf="apodData.media_type === 'image'; else otherMedia">
+            <img
+              [src]="apodData.hdurl || apodData.url"
+              class="card-img-top img-fluid"
+              [alt]="apodData.title"
+            />
+          </ng-container>
+
+          <ng-template #otherMedia>
+            <ng-container *ngIf="apodData.media_type === 'video'; else unsupportedMedia">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  [src]="apodData.url"
+                  title="NASA APOD video"
+                  allowfullscreen
+                  loading="lazy"
+                ></iframe>
+              </div>
+            </ng-container>
+
+            <ng-template #unsupportedMedia>
+              <div class="p-3 text-center text-muted small">
+                This media type is not supported for display.
+              </div>
+            </ng-template>
+          </ng-template>
+
+            <div class="card-body">
+              <h5 class="card-title">{{ apodData.title }}</h5>
+              <p class="text-muted small">{{ apodData.date }}</p>
+              <p class="card-text">
+                {{ apodData.explanation }}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

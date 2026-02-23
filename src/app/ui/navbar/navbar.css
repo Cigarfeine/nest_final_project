@@ -1,0 +1,69 @@
+.navbar-brand img {
+  height: 48px;
+}
+
+.navbar {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e9ecef;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.95rem;
+  padding: 0.65rem 1rem;
+  color: #1c2630 !important;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.navbar-nav .nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+}
+
+.navbar-search-input {
+  max-width: 220px;
+  border-radius: 999px;
+  padding-left: 0.9rem;
+  padding-right: 0.9rem;
+  font-size: 0.9rem;
+}
+
+.navbar-search-input::placeholder {
+  color: #adb5bd;
+}
+
+.navbar-search-btn {
+  border-radius: 999px;
+  font-size: 0.85rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.navbar-nav .btn {
+  white-space: nowrap;
+}
+
+.navbar .nav-link.dropdown-toggle::after {
+  margin-left: 0.25rem;
+}
+
+.navbar .dropdown-menu {
+  border-radius: 0.75rem;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.navbar .dropdown-item {
+  font-size: 0.9rem;
+  padding-top: 0.45rem;
+  padding-bottom: 0.45rem;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #f1f3f5;
+  color: #0d6efd;
+}
